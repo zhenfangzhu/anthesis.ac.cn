@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<script>
+// Keep old public links on the canonical HTTPS site; leave local previews alone.
+if ((location.hostname === 'anthesis.ac.cn' || location.hostname === 'www.anthesis.ac.cn') &&
+    (location.protocol !== 'https:' || location.hostname !== 'anthesis.ac.cn')) {
+  location.replace('https://anthesis.ac.cn' + location.pathname + location.search + location.hash);
+}
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="我更在意的是，一段经历有没有改变之后的我。">
+<meta name="theme-color" content="#f4f3ed">
+<title>如果让 AI 每晚都做梦，十年后醒来的会是谁？ — 研究笔记</title>
+<link rel="icon" type="image/png" sizes="64x64" href="assets/magnolia-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=aee9bef31c8e">
+<script src="language.js?v=6112f0f33bdc" defer></script>
+<link rel="canonical" href="https://anthesis.ac.cn/if-ai-could-dream.html">
+<link rel="alternate" hreflang="zh-CN" href="https://anthesis.ac.cn/if-ai-could-dream.html">
+<link rel="alternate" hreflang="en" href="https://anthesis.ac.cn/en/if-ai-could-dream.html">
+<link rel="alternate" hreflang="x-default" href="https://anthesis.ac.cn/if-ai-could-dream.html">
+<meta name="author" content="朱振方 Zhenfang Zhu">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="Anthesis">
+<meta property="og:title" content="如果让 AI 每晚都做梦，十年后醒来的会是谁？ — 研究笔记">
+<meta property="og:description" content="我更在意的是，一段经历有没有改变之后的我。">
+<meta property="og:url" content="https://anthesis.ac.cn/if-ai-could-dream.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://anthesis.ac.cn/assets/ai-dream-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://anthesis.ac.cn/#website","url":"https://anthesis.ac.cn/","name":"Anthesis","inLanguage":["zh-CN","en"],"creator":{"@id":"https://anthesis.ac.cn/about.html#person"}},{"@type":"Person","@id":"https://anthesis.ac.cn/about.html#person","name":"Zhenfang Zhu","alternateName":"朱振方","url":"https://anthesis.ac.cn/about.html","sameAs":["https://zhuzhenfang.com/","https://github.com/zhenfangzhu"],"jobTitle":["Co-founder of Redding AI","AI Agent researcher"],"image":"https://anthesis.ac.cn/assets/zhenfang-zhu.jpg","description":"朱振方（Zhenfang Zhu），中国科学技术大学本科毕业，Redding AI 联合创始人，关注 AI Agent 与人与 AI 的长期共同成长。Anthesis 是他的个人研究网站。","alumniOf":{"@type":"CollegeOrUniversity","name":"中国科学技术大学","alternateName":"University of Science and Technology of China","url":"https://www.ustc.edu.cn/"}},{"@type":"Article","@id":"https://anthesis.ac.cn/if-ai-could-dream.html#page","url":"https://anthesis.ac.cn/if-ai-could-dream.html","name":"如果让 AI 每晚都做梦，十年后醒来的会是谁？ — 研究笔记","description":"我更在意的是，一段经历有没有改变之后的我。","isPartOf":{"@id":"https://anthesis.ac.cn/#website"},"inLanguage":"zh-CN","author":{"@id":"https://anthesis.ac.cn/about.html#person"},"headline":"如果让 AI 每晚都做梦，十年后醒来的会是谁？","datePublished":"2026-12-05","dateModified":"2026-12-05","mainEntityOfPage":"https://anthesis.ac.cn/if-ai-could-dream.html"}]}</script>
+</head>
+<body class="article-page">
+<header class="site-header"><a class="wordmark" href="./index.html" aria-label="Anthesis 首页"><img class="brand-bloom" src="assets/apple-touch-icon.png" width="180" height="180" alt="" fetchpriority="high" loading="eager"><span>Anthesis</span></a><nav class="site-nav" aria-label="主导航"><a href="./index.html"><span class="nav-full">首页</span><span class="nav-compact">首页</span></a><a href="./models.html"><span class="nav-full">模型与评测</span><span class="nav-compact">模型</span></a><a href="./notes.html" aria-current="location"><span class="nav-full">研究笔记</span><span class="nav-compact">笔记</span></a><a href="./about.html"><span class="nav-full">关于我</span><span class="nav-compact">关于我</span></a></nav><details class="mobile-nav"><summary aria-label="打开导航菜单">菜单 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M3 5h10M3 11h10"/></svg></summary><nav aria-label="手机导航"><a href="./index.html">首页</a><a href="./models.html">模型与评测</a><a href="./notes.html" aria-current="location">研究笔记</a></nav></details><details class="language-switch"><summary aria-label="Language / 语言"><span class="language-current">中文</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary><div class="language-options" role="group" aria-label="Language / 语言"><a href="./if-ai-could-dream.html" data-language="zh" lang="zh-CN" aria-current="true">中文</a><a href="./en/if-ai-could-dream.html" data-language="en" lang="en">English</a></div></details></header>
+<main class="article-main">
+<article aria-labelledby="article-title">
+<header class="article-header">
+<a class="article-back" href="./notes.html">← 研究笔记</a>
+<p class="article-meta"><span>研究笔记</span><span aria-hidden="true">·</span><time datetime="2026-12-05">2026 年 12 月 5 日</time></p>
+<h1 id="article-title">如果让 AI 每晚都做梦，十年后醒来的会是谁？</h1>
+<p class="article-byline"><span>作者：</span><a href="./about.html" rel="author">朱振方 Zhenfang Zhu</a></p>
+<p class="article-deck brand-emphasis">我相信，下一次智能革命，<br>将发生在人类停止提问、机器开始做梦的那一刻。</p>
+</header>
+<div class="article-body">
+<h2>前言</h2>
+<p>2025 年 1 月 8 日，我记下一个梦。</p>
+<p>一个陌生人闯进我家，手慢慢伸向口袋。我以为他身上有武器，于是动了手。他死后，我在他身上只找到一部旧小灵通。楼上一位阿姨提着菜，看了我一眼，继续上楼。外面在下雪。</p>
+<p>从六年级那个暑假起，我一睡着就会做梦，哪怕只是小憩一会儿。</p>
+<p>我也习惯了醒来以后把梦记下来。在这样的梦里，自己不会真的死，我也知道。可那个人把手伸向口袋时，我还是下意识地作出了反应。</p>
+<p>等他倒在地上一动不动，我坐在他旁边，问自己，既然知道自己不会死，刚才为什么非要那么做？</p>
+<p>我在梦里没想明白。醒来以后，还在想。<strong>有时候我觉得，醒来以后接着想的这一段，也是梦的继续。</strong></p>
+<p>我把个人网站上记录梦境的地方叫作「另一边」。这些年，我写下了几千条梦境，小灵通只是其中一条。有些我记得很清，有些要读到最后，我才想起自己做过这样一个梦。</p>
+<p>还有些梦，里面的人去了哪里，事情怎么收场，我早就忘了。当时没想明白的问题，有些我到今天还在想。</p>
+<p>我慢慢习惯把自己的人生看成两个世界。一个发生在睁开眼睛以后，留下履历、作品和关系。一个发生在闭上眼睛以后，许多事只有我记得。</p>
+<p>偶尔，这两个世界也会相遇。梦里的一个念头，可以在很多年后的某个白天，让我作出一个不同的选择。</p>
+<p>后来，我就不大想证明梦究竟算不算真实了。<strong>我更在意的是，一段经历有没有改变之后的我。</strong></p>
+<p>现在，这个问题把我带到了一项想做的研究上。</p>
+<blockquote class="brand-emphasis"><p>我想让 AI 做梦。</p></blockquote>
+<h2>最后十分钟</h2>
+<p>我想象过这样一幕。</p>
+<p>2037 年，一台在轨工作了十年的空间望远镜即将退役。最后一张观测计划表上，地面团队特意留了十分钟空白。</p>
+<blockquote class="brand-emphasis"><p>看哪里，由望远镜上的模型自己决定。</p></blockquote>
+<p>它没有犹豫，选了一片拍过许多次的天区，连拍两张。两次曝光之间，把望远镜指向往左挪了一点。</p>
+<p>传回地面的，两张几乎全黑的原图，附着一句话。</p>
+<p>“先别把星星对齐，看右下角。”</p>
+<p>值班的人把照片来回切换。星星都向右跳了几格，只有一个白点纹丝不动。有人伸手擦了擦显示器。屏幕是干净的。</p>
+<p> 他们开始怀疑，会不会是相机里有个地方出了问题，照片上才多了这么一个白点？</p>
+<p>有人翻出模型的记录，想知道它什么时候想到要挪这一下。往回找了四年，找到一场婚礼。</p>
+<p>那是模型在发射前读过的一本相机维修手册。里面有三张照片，一张是海，一张是婚礼，一张是雪后的停车场。三张照片的右上角，都悬着一弯细细的黑影。一根睫毛掉进了相机，跟着摄影师去了海边，参加了一场婚礼，又过了一个冬天。</p>
+<p>模型当年给这几页留下的摘要只有四个字。</p>
+<blockquote class="brand-emphasis"><p>相机清洁</p></blockquote>
+<p>飞行第六年，它梦见自己在那场婚礼上拍照。镜头对着宾客，右上角有一弯黑影。镜头转向窗外，宾客都出了画面，那根睫毛还在老地方。</p>
+<p>它忽然想起星图上的白点。会不会也是相机里的东西？它在梦里把望远镜往旁边挪了一点。星星都挪了位置，白点果然没动。</p>
+<p>它正想记下「白点来自相机」，忽然想起，自己还在做梦。刚才那个白点之所以没动，是因为它先想到了那根睫毛，就让白点也留在了原处。</p>
+<p>那如果它真是一颗星星呢？</p>
+<p>它把梦倒回去，又转了一次望远镜。这回，白点跟着旁边的星星一起挪了位置。</p>
+<p>两个结果，它都梦得出来。这一晚，它想明白了一件事：只要让真正的望远镜挪一下，看看白点跟不跟着星星走，它就能知道该往哪里查了。</p>
+<p>它给自己留了一句话。</p>
+<p>“以后要是有十分钟，让我拍这两张照片。”</p>
+<p>四年后，它等到了。</p>
+<h2>我想训练的，就是这中间的能力。</h2>
+<p>白天没被留意的两件事，到了夜里碰在一起，也许会让模型自己问出一个白天没人问过的问题。</p>
+<p>有些事，在梦里试过，醒着的时候也就敢去做了。</p>
+<p>我的勇气有一部分就是这么来的。我也想让模型有这样的体验。它知道自己在做梦，就可以换个做法试一试。等它醒来，再做决定时，会记得自己还走过另一条路。</p>
+<p>假如发射那天，我们把模型复制成两份。此后十年，每一张照片，每一条从地面传来的消息，它们都在同一刻收到。它们看过一模一样的白天，却各自梦了三千多个夜晚。</p>
+<p>退役那天，我想给它们各递一张空白的观测计划表，先别让它们看见对方写了什么。告诉它们“望远镜还能工作最后十分钟。整片天空都在你面前。你想看哪里？”</p>
+<p>十年前，我知道递给谁都一样。十年后，我还敢这么说吗？</p>
+<h2>天亮以后</h2>
+<p>我更多想到的，还是新一代的孩子们，他们是AI 原住民。</p>
+<p>今年夏天，我见过孩子们花两个小时，让 AI 一遍遍修改自己做的小游戏。没有老师布置这项作业，也没有奖品。游戏已经能玩了，他们还觉得有地方可以更好。</p>
+<p>我想做一个随着人的能力成长而成长的 Agent。我希望它能做梦，也是因为原住民会长大。</p>
+<p>孩子起初不会做的时候，AI 有本事帮他把脑子里的东西快速做出来，这非常简单。</p>
+<p>但等孩子有了自己的判断，AI 也得重新认识眼前这个人。</p>
+<p>十年足够它记住一个孩子的许多习惯，也足够那个孩子长出一些旧记录里根本找不到的想法。</p>
+<p>我希望到那一天，AI 还肯给这个孩子留一点地方，让他做出一件连它都没想到的事，AI 越来越强，我们和它生活几年后，我们会成为什么样的人？</p>
+<p>假设有这么一天，游戏里的一辆红色小车撞上墙，穿了过去。AI 修得很快。孩子盯着屏幕说，“等一下，我还想看一眼它刚才是怎么坏的。”</p>
+<p>那天夜里，AI 又把小车开回墙前。它放慢时间，看清了小车穿过去的最后一帧。它也想起几个月前，这个孩子碰见故障，总是催它赶快修好。也许这回，他想自己弄明白原因。天亮以前，它把两个版本都留在了桌面上。</p>
+<p>第二天，孩子打开了那份出了错的游戏。</p>
+<p>他把墙拖到地图中央，又在墙背后画了一小块蓝色的海。</p>
+<blockquote class="brand-emphasis"><p>“我昨天就在想，穿过去以后，能不能到另一个地方？”</p></blockquote>
+<hr class="article-divider">
+<p>AI 梦了整整一夜。</p>
+<p><strong>直到孩子画出那片海，它才知道，孩子想做的是一扇门。</strong></p>
+</div>
+<footer class="article-footer"><p><a href="https://mp.weixin.qq.com/s/z8inIsheZxklVlyftrqjHQ" target="_blank" rel="noopener noreferrer">公众号原文</a></p><a class="article-back" href="./notes.html">返回研究笔记</a></footer>
+</article>
+</main>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>

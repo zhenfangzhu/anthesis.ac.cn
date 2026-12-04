@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+// Keep old public links on the canonical HTTPS site; leave local previews alone.
+if ((location.hostname === 'anthesis.ac.cn' || location.hostname === 'www.anthesis.ac.cn') &&
+    (location.protocol !== 'https:' || location.hostname !== 'anthesis.ac.cn')) {
+  location.replace('https://anthesis.ac.cn' + location.pathname + location.search + location.hash);
+}
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="What matters more to me is whether an experience changes the person I am afterward.">
+<meta name="theme-color" content="#f4f3ed">
+<title>If we let AI dream every night, who will wake up ten years from now? — Research notes</title>
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/magnolia-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css?v=aee9bef31c8e">
+<script src="../language.js?v=6112f0f33bdc" defer></script>
+<link rel="canonical" href="https://anthesis.ac.cn/en/if-ai-could-dream.html">
+<link rel="alternate" hreflang="zh-CN" href="https://anthesis.ac.cn/if-ai-could-dream.html">
+<link rel="alternate" hreflang="en" href="https://anthesis.ac.cn/en/if-ai-could-dream.html">
+<link rel="alternate" hreflang="x-default" href="https://anthesis.ac.cn/if-ai-could-dream.html">
+<meta name="author" content="朱振方 Zhenfang Zhu">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="Anthesis">
+<meta property="og:title" content="If we let AI dream every night, who will wake up ten years from now? — Research notes">
+<meta property="og:description" content="What matters more to me is whether an experience changes the person I am afterward.">
+<meta property="og:url" content="https://anthesis.ac.cn/en/if-ai-could-dream.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://anthesis.ac.cn/assets/ai-dream-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://anthesis.ac.cn/#website","url":"https://anthesis.ac.cn/","name":"Anthesis","inLanguage":["zh-CN","en"],"creator":{"@id":"https://anthesis.ac.cn/about.html#person"}},{"@type":"Person","@id":"https://anthesis.ac.cn/about.html#person","name":"Zhenfang Zhu","alternateName":"朱振方","url":"https://anthesis.ac.cn/about.html","sameAs":["https://zhuzhenfang.com/","https://github.com/zhenfangzhu"],"jobTitle":["Co-founder of Redding AI","AI Agent researcher"],"image":"https://anthesis.ac.cn/assets/zhenfang-zhu.jpg","description":"Zhenfang Zhu (朱振方), a graduate of the University of Science and Technology of China, is a co-founder of Redding AI. He studies AI agents and how people and AI grow together over time. Anthesis is his personal research website.","alumniOf":{"@type":"CollegeOrUniversity","name":"中国科学技术大学","alternateName":"University of Science and Technology of China","url":"https://www.ustc.edu.cn/"}},{"@type":"Article","@id":"https://anthesis.ac.cn/en/if-ai-could-dream.html#page","url":"https://anthesis.ac.cn/en/if-ai-could-dream.html","name":"If we let AI dream every night, who will wake up ten years from now? — Research notes","description":"What matters more to me is whether an experience changes the person I am afterward.","isPartOf":{"@id":"https://anthesis.ac.cn/#website"},"inLanguage":"en","author":{"@id":"https://anthesis.ac.cn/about.html#person"},"headline":"If we let AI dream every night, who will wake up ten years from now?","datePublished":"2026-12-05","dateModified":"2026-12-05","mainEntityOfPage":{"@id":"https://anthesis.ac.cn/en/if-ai-could-dream.html"}}]}</script>
+</head>
+<body class="article-page">
+<header class="site-header"><a class="wordmark" href="./index.html" aria-label="Anthesis home"><img class="brand-bloom" src="../assets/apple-touch-icon.png" width="180" height="180" alt="" fetchpriority="high" loading="eager"><span>Anthesis</span></a><nav class="site-nav" aria-label="Main navigation"><a href="./index.html"><span class="nav-full">Home</span><span class="nav-compact">Home</span></a><a href="./models.html"><span class="nav-full">Models &amp; evaluations</span><span class="nav-compact">Model</span></a><a href="./notes.html" aria-current="location"><span class="nav-full">Research notes</span><span class="nav-compact">Notes</span></a><a href="./about.html"><span class="nav-full">About me</span><span class="nav-compact">About me</span></a></nav><details class="mobile-nav"><summary aria-label="Open navigation menu">Menu <svg viewbox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M3 5h10M3 11h10"></path></svg></summary><nav aria-label="Mobile navigation"><a href="./index.html">Home</a><a href="./models.html">Models &amp; evaluations</a><a href="./notes.html" aria-current="location">Research notes</a></nav></details><details class="language-switch"><summary aria-label="Language / 语言"><span class="language-current">English</span><svg viewbox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="m4 6 4 4 4-4"></path></svg></summary><div class="language-options" role="group" aria-label="Language / 语言"><a href="../if-ai-could-dream.html" data-language="zh" lang="zh-CN">中文</a><a href="./if-ai-could-dream.html" data-language="en" lang="en" aria-current="true">English</a></div></details></header>
+<main class="article-main">
+<article aria-labelledby="article-title">
+<header class="article-header">
+<a class="article-back" href="./notes.html">← Research notes</a>
+<p class="article-meta"><span>Research notes</span><span aria-hidden="true">·</span><time datetime="2026-12-05">December 5, 2026</time></p>
+<h1 id="article-title">If we let AI dream every night, who will wake up ten years from now?</h1>
+<p class="article-byline"><span>Author: </span><a href="./about.html" rel="author">朱振方 Zhenfang Zhu</a></p>
+<p class="article-deck brand-emphasis">I believe the next revolution in intelligence will come<br>the moment humans stop asking questions and machines begin to dream.</p>
+</header>
+<div class="article-body">
+<h2>Preface</h2>
+<p>On January 8, 2025, I wrote down a dream.</p>
+<p>A stranger broke into my home and slowly reached into his pocket. I thought he had a weapon, so I struck him. After he died, all I found on him was an old Little Smart mobile phone. A woman from upstairs glanced at me, groceries in hand, and kept climbing. Outside, it was snowing.</p>
+<p>Ever since the summer of sixth grade, I’ve dreamed whenever I fall asleep, even if I’m only taking a nap.</p>
+<p>I’ve also got into the habit of writing my dreams down when I wake. In dreams like these, I know I won’t really die. Still, when the man reached into his pocket, I reacted on instinct.</p>
+<p>Once he lay motionless on the floor, I sat down beside him and asked myself: if I knew I wouldn’t die, why did I feel I had to do that?</p>
+<p>I couldn’t work it out in the dream. After I woke, I kept thinking about it. <strong>Sometimes it feels as if the thinking I do after I wake is part of the dream, too.</strong></p>
+<p>The part of my personal website where I keep my dreams is called “The Other Side.” Over the years I’ve written down thousands. The one about the phone is just one of them. Some I remember clearly. Others I have to read to the end before I remember dreaming them at all.</p>
+<p>In other dreams, I’ve long since forgotten where the people went or how things ended. Some of the questions I couldn’t answer then are still on my mind today.</p>
+<p>I’ve grown used to thinking of my life as two worlds. One begins when I open my eyes. It leaves a record of the things I’ve done and made, and the people I’ve known. The other begins when I close my eyes. Much of what happens there is mine alone to remember.</p>
+<p>Sometimes the two worlds meet. A thought I had in a dream can lead me, years later on an ordinary day, to make a different choice.</p>
+<p>Eventually I lost interest in proving whether dreams count as real. <strong>What matters more to me is whether an experience changes the person I am afterward.</strong></p>
+<p>That question has led me to a piece of research I want to do.</p>
+<blockquote class="brand-emphasis"><p>I want to let AI dream.</p></blockquote>
+<h2>The last ten minutes</h2>
+<p>Here’s a scene I’ve imagined.</p>
+<p>It’s 2037. A space telescope is about to retire after ten years in orbit. On the final observing schedule, the ground team has deliberately left ten minutes blank.</p>
+<blockquote class="brand-emphasis"><p>The model aboard the telescope gets to decide where to look.</p></blockquote>
+<p>Without hesitating, it picks a patch of sky it has photographed many times and takes two exposures. Between them, it nudges the telescope a little to the left.</p>
+<p>Two nearly black raw images come back to Earth, along with a message.</p>
+<p>“Before you line up the stars, look in the lower right corner.”</p>
+<p>The people on duty flip between the images. The stars all jump a few pixels to the right. One white dot stays put. Someone reaches out and wipes the monitor. The screen is clean.</p>
+<p> They begin to wonder: could a fault somewhere in the camera have added that white dot to the picture?</p>
+<p>Someone goes through the model’s records to see when it first thought of nudging the telescope. Four years back, they come across a wedding.</p>
+<p>Before launch, the model had read a camera repair manual. It contained three photographs: the sea, a wedding, and a parking lot after snowfall. In the upper right corner of all three hung a thin, curved shadow. An eyelash had fallen into the camera. It had gone to the seaside with the photographer, attended a wedding, and stayed through the winter.</p>
+<p>The model’s summary of those pages had been just two words.</p>
+<blockquote class="brand-emphasis"><p>Camera cleaning</p></blockquote>
+<p>In its sixth year in orbit, it dreams it’s taking photographs at that wedding. It points the lens at the guests. There’s a curved shadow in the upper right corner. It turns toward the window. The guests leave the frame. The eyelash stays where it was.</p>
+<p>Suddenly it remembers the white dot in the star images. Could that be something in the camera, too? In the dream, it points the telescope a little to one side. The stars shift. Sure enough, the dot stays put.</p>
+<p>It’s about to write down “the white dot comes from the camera” when it remembers it’s dreaming. The dot stayed put because the eyelash came to mind first, and the model left the dot where it was.</p>
+<p>What if it really is a star?</p>
+<p>It rewinds the dream and turns the telescope again. This time the dot moves with the stars around it.</p>
+<p>It can dream up either result. That night, one thing becomes clear: if it can nudge the real telescope and see whether the dot moves with the stars, it will know where to look next.</p>
+<p>It leaves itself a note.</p>
+<p>“If I ever get ten minutes, let me take those two pictures.”</p>
+<p>Four years later, it gets its chance.</p>
+<h2>This is the ability I want to train.</h2>
+<p>Two things that went unnoticed during the day might meet in the night and lead the model to ask a question no one asked it while it was awake.</p>
+<p>There are things I dare to do when I’m awake because I’ve already tried them in a dream.</p>
+<p>That’s where some of my courage comes from. I’d like a model to have that experience, too. Knowing it’s dreaming, it can try doing something differently. When it wakes and has to make a decision, it will remember having taken another path.</p>
+<p>Suppose that on launch day we make two copies of the model. For the next ten years, every photograph and every message from Earth reaches both at the same instant. They see exactly the same days. For more than three thousand nights, each dreams its own dreams.</p>
+<p>On the day the telescope retires, I’d like to hand each copy a blank observing schedule. Neither gets to see what the other writes. I’d tell them, “The telescope has ten minutes left. The whole sky is in front of you. Where do you want to look?”</p>
+<p>Ten years ago, I knew it made no difference which copy I asked. Ten years later, would I still be so sure?</p>
+<h2>After daybreak</h2>
+<p>I find myself thinking most about the children growing up now. They’re the first generation to have AI around from the start.</p>
+<p>This summer I watched children spend two hours asking an AI to revise the little games they’d made, over and over. No teacher had set the assignment. There was no prize. The games already worked. The children could still see ways to make them better.</p>
+<p>I want to build an agent that grows as a person’s abilities grow. One reason I want it to dream is that those children will grow up.</p>
+<p>Early on, when a child doesn’t yet know how to make something, AI can quickly help him build what he has in mind. That’s the easy part.</p>
+<p>Once the child begins to develop his own judgment, the AI has to get to know the person in front of it all over again.</p>
+<p>Ten years is enough time to learn a great many of a child’s habits. It’s also enough time for the child to have ideas that appear nowhere in those old records.</p>
+<p>When that day comes, I hope the AI will still leave him room to do something even it hasn’t imagined. AI keeps getting more capable. After years of living with it, what kind of people will we become?</p>
+<p>Imagine that one day a little red car in a game hits a wall and goes right through it. The AI is quick to fix it. The child stares at the screen. “Wait. I want to see how it broke again.”</p>
+<p>That night the AI drives the little car back to the wall. It slows time until it can see the last frame as the car passes through. A few months earlier, whenever anything broke, this child would hurry it along to fix the problem. Maybe this time he wants to figure out the cause himself. Before morning, it leaves both versions on the desktop.</p>
+<p>The next day, the child opens the broken version of the game.</p>
+<p>He drags the wall to the middle of the map. Behind it, he paints a little patch of blue sea.</p>
+<blockquote class="brand-emphasis"><p>“I was wondering yesterday,” he says. “What if going through it could take you somewhere else?”</p></blockquote>
+<hr class="article-divider">
+<p>The AI dreamed all night.</p>
+<p><strong>Only when the child paints that patch of sea does it understand. What he wanted to make was a door.</strong></p>
+</div>
+<footer class="article-footer"><p><a href="https://mp.weixin.qq.com/s/z8inIsheZxklVlyftrqjHQ" target="_blank" rel="noopener noreferrer">Original article on WeChat</a></p><a class="article-back" href="./notes.html">Back to research notes</a></footer>
+</article>
+</main>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>
