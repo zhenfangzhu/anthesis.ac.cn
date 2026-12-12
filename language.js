@@ -28,15 +28,22 @@
   drawer.append(toggle, options);
   fallback.replaceWith(drawer);
 
+  // Both translations use the same section IDs. Keep real links so opening
+  // another tab or copying the destination also preserves the section.
+  function syncLanguageLinks() {
+    for (const link of options.querySelectorAll('a[data-language]')) {
+      link.search = location.search;
+      link.hash = location.hash;
+    }
+  }
+  syncLanguageLinks();
+  window.addEventListener('hashchange', syncLanguageLinks);
+
   function setOpen(open) {
     drawer.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', String(open));
     options.inert = !open;
     options.setAttribute('aria-hidden', String(!open));
-    if (open) {
-      const menu = document.querySelector('.mobile-nav');
-      if (menu) menu.open = false;
-    }
   }
   setOpen(false);
   toggle.addEventListener('click', () => setOpen(!drawer.classList.contains('is-open')));
@@ -51,8 +58,5 @@
   });
   options.addEventListener('click', event => {
     if (event.target.closest('a')) setOpen(false);
-  });
-  document.querySelector('.mobile-nav')?.addEventListener('toggle', event => {
-    if (event.target.open) setOpen(false);
   });
 })();
