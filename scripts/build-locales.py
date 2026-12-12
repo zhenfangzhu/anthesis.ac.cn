@@ -13,8 +13,11 @@ PAGES = ['index.html', 'about.html', 'models.html', 'notes.html', 'why-anthesis.
 ORIGIN = 'https://anthesis.ac.cn'
 TRANSLATIONS = json.loads((ROOT / 'assets/translations-en.json').read_text())
 
+def public_name(name):
+    return '' if name == 'index.html' else name
+
 def url(name, english=False):
-    return ORIGIN + ('/en/' if english else '/') + ('' if name == 'index.html' else name)
+    return ORIGIN + ('/en/' if english else '/') + public_name(name)
 
 def translate(value):
     if isinstance(value, list): return [translate(item) for item in value]
@@ -23,8 +26,8 @@ def translate(value):
     return value.replace(key, TRANSLATIONS[key]) if key in TRANSLATIONS else value
 
 def switch(name, english):
-    zh = '../' + name if english else './' + name
-    en = './' + name if english else './en/' + name
+    zh = ('../' if english else './') + public_name(name)
+    en = ('./' if english else './en/') + public_name(name)
     return ('<div class="language-options" role="group" aria-label="Language / 语言">'
             f'<a href="{zh}" data-language="zh" lang="zh-CN"' + (' aria-current="true"' if not english else '') + '>中文</a>'
             f'<a href="{en}" data-language="en" lang="en"' + (' aria-current="true"' if english else '') + '>English</a></div>')
@@ -48,6 +51,8 @@ class EnglishPage(HTMLParser):
             elif key in ('href', 'src') and re.match(r'(?:\./)?(?:assets/|style\.css|language\.js)', value):
                 attrs[key] = '../' + value.removeprefix('./')
         if tag == 'link' and attrs.get('rel') == 'canonical': attrs['href'] = url(self.name, True)
+        if tag == 'a' and attrs.get('href') == 'https://zhuzhenfang.com/zh/':
+            attrs['href'] = 'https://zhuzhenfang.com/en/'
         if tag == 'meta' and attrs.get('property') == 'og:url': attrs['content'] = url(self.name, True)
         self.output.append('<' + tag + ''.join(' ' + k + ('' if v is None else '="' + escape(v, quote=True) + '"') for k,v in attrs.items()) + '>')
     def handle_endtag(self, tag):
