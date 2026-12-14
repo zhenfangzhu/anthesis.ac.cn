@@ -108,6 +108,12 @@ if ((location.hostname === 'anthesis.ac.cn' || location.hostname === 'www.anthes
 <footer class="article-footer"><p><a href="https://mp.weixin.qq.com/s/z8inIsheZxklVlyftrqjHQ" target="_blank" rel="noopener noreferrer">公众号原文</a></p><a class="article-back" href="./notes.html">返回研究笔记</a></footer>
 </article>
 </main>
-<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+window.addEventListener('load', () => {
+  const counter = document.createElement('script');
+  counter.src = 'https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js';
+  document.head.append(counter);
+}, { once: true });
+</script>
 </body>
 </html>

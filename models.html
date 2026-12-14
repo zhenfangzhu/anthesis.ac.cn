@@ -83,6 +83,12 @@ if ((location.hostname === 'anthesis.ac.cn' || location.hostname === 'www.anthes
 </section>
 <p class="compact-footnote">以上为公开研究整理。Anthesis 独立测评与排名尚未发布。</p>
 </main>
-<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+window.addEventListener('load', () => {
+  const counter = document.createElement('script');
+  counter.src = 'https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js';
+  document.head.append(counter);
+}, { once: true });
+</script>
 </body>
 </html>

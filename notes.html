@@ -42,6 +42,12 @@ if ((location.hostname === 'anthesis.ac.cn' || location.hostname === 'www.anthes
 <li><a class="notes-editorial-entry" href="./why-anthesis.html"><span class="notes-editorial-number" aria-hidden="true">01</span><div><h2>为什么是 Anthesis</h2><p>当我们与人工智能共同成长，我们会成为什么？</p></div></a></li>
 </ul>
 </main>
-<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+window.addEventListener('load', () => {
+  const counter = document.createElement('script');
+  counter.src = 'https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js';
+  document.head.append(counter);
+}, { once: true });
+</script>
 </body>
 </html>

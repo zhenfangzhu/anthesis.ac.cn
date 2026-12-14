@@ -84,6 +84,12 @@ if ((location.hostname === 'anthesis.ac.cn' || location.hostname === 'www.anthes
 })();
 </script>
 
-<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+window.addEventListener('load', () => {
+  const counter = document.createElement('script');
+  counter.src = 'https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js';
+  document.head.append(counter);
+}, { once: true });
+</script>
 </body>
 </html>

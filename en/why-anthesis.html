@@ -68,6 +68,12 @@ if ((location.hostname === 'anthesis.ac.cn' || location.hostname === 'www.anthes
 <footer class="article-footer"><p>Definition: <a href="https://ahdictionary.com/word/search.html?q=anthesis" target="_blank" rel="noopener noreferrer">The American Heritage Dictionary</a></p><a class="article-back" href="./notes.html">Back to research notes</a></footer>
 </article>
 </main>
-<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+window.addEventListener('load', () => {
+  const counter = document.createElement('script');
+  counter.src = 'https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js';
+  document.head.append(counter);
+}, { once: true });
+</script>
 </body>
 </html>
